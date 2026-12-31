@@ -381,7 +381,7 @@ for (const [key, data] of Object.entries(embeddedProjects)) {
 window.portfolioProjects.gym = 'https://apex-gym-c6144.web.app/';
 document.getElementById('stage-link').href = window.portfolioProjects.gym;
 document.querySelectorAll('.project-link').forEach(a => {
-  a.href = a.getAttribute('href').includes('apex-gym') ? window.portfolioProjects.gym : window.portfolioProjects.editor;
+  if(a.getAttribute('href').includes('apex-gym')) a.href = window.portfolioProjects.gym;
 });
 </script><script>(() => {
   const canvas = document.getElementById('devil');
